@@ -1,0 +1,159 @@
+{
+  "schema_version": "event-coordination-stage-snapshot/2",
+  "snapshot_id": "20261127T001457181250Z-stage-07",
+  "run_id": "20261127T001457181250Z",
+  "stage": "decision-and-approval",
+  "sequence": 7,
+  "created_at": "2026-11-27T00:14:59.128288Z",
+  "status": "partial",
+  "predecessor": {
+    "snapshot_id": "20261127T001457181250Z-stage-06",
+    "path": "06-feasibility-testing.json",
+    "sha256": "sha256:a0de51be8f09807eb1e3c7105e483d5e8bde9c75b2304172834c0e46478050b0"
+  },
+  "state": {
+    "recommendation": null,
+    "tradeoffs": [
+      {
+        "id": "20261127T001457181250Z-catering-tradeoff",
+        "summary": "Compare catering capacity and listed cost.",
+        "evidence_ids": [
+          "20261127T001457181250Z-vendor-record",
+          "20261127T001457181250Z-budget"
+        ],
+        "option_ids": [
+          "20261127T001457181250Z-option-1",
+          "20261127T001457181250Z-option-2"
+        ]
+      }
+    ],
+    "learner_decisions": [],
+    "approval_requirements": [
+      {
+        "id": "20261127T001457181250Z-plan-approval",
+        "summary": "Plan, date, and venue review.",
+        "evidence_ids": [
+          "20261127T001457181250Z-event-brief",
+          "20261127T001457181250Z-venue-page"
+        ],
+        "owner": "Operations",
+        "status": "pending"
+      },
+      {
+        "id": "20261127T001457181250Z-approval-venue",
+        "summary": "venue spending review.",
+        "evidence_ids": [
+          "20261127T001457181250Z-budget"
+        ],
+        "owner": "Operations",
+        "status": "pending"
+      },
+      {
+        "id": "20261127T001457181250Z-approval-catering",
+        "summary": "catering spending review.",
+        "evidence_ids": [
+          "20261127T001457181250Z-budget"
+        ],
+        "owner": "Operations",
+        "status": "pending"
+      },
+      {
+        "id": "20261127T001457181250Z-approval-accessibility",
+        "summary": "accessibility spending review.",
+        "evidence_ids": [
+          "20261127T001457181250Z-budget"
+        ],
+        "owner": "Learner Experience",
+        "status": "pending"
+      },
+      {
+        "id": "20261127T001457181250Z-approval-production",
+        "summary": "production spending review.",
+        "evidence_ids": [
+          "20261127T001457181250Z-budget"
+        ],
+        "owner": "Programme",
+        "status": "pending"
+      },
+      {
+        "id": "20261127T001457181250Z-approval-communications",
+        "summary": "communications spending review.",
+        "evidence_ids": [
+          "20261127T001457181250Z-budget"
+        ],
+        "owner": "Communications",
+        "status": "pending"
+      },
+      {
+        "id": "20261127T001457181250Z-approval-security",
+        "summary": "security spending review.",
+        "evidence_ids": [
+          "20261127T001457181250Z-budget"
+        ],
+        "owner": "Operations",
+        "status": "pending"
+      },
+      {
+        "id": "20261127T001457181250Z-approval-contingency",
+        "summary": "contingency spending review.",
+        "evidence_ids": [
+          "20261127T001457181250Z-budget"
+        ],
+        "owner": "Operations",
+        "status": "pending"
+      }
+    ]
+  },
+  "consumed_record_ids": [
+    "20261127T001457181250Z-feasibility-1",
+    "20261127T001457181250Z-feasibility-2",
+    "20261127T001457181250Z-gap-floor-plan-or-image"
+  ],
+  "produced_record_ids": [
+    "20261127T001457181250Z-defer",
+    "20261127T001457181250Z-catering-tradeoff",
+    "20261127T001457181250Z-plan-approval",
+    "20261127T001457181250Z-approval-venue",
+    "20261127T001457181250Z-approval-catering",
+    "20261127T001457181250Z-approval-accessibility",
+    "20261127T001457181250Z-approval-production",
+    "20261127T001457181250Z-approval-communications",
+    "20261127T001457181250Z-approval-security",
+    "20261127T001457181250Z-approval-contingency"
+  ],
+  "unresolved": [
+    {
+      "id": "20261127T001457181250Z-gap-floor-plan-or-image",
+      "summary": "Venue note refers to a public floor plan but no official media URL was disclosed.",
+      "evidence_ids": [
+        "20261127T001457181250Z-floor-plan-or-image"
+      ],
+      "status": "unverified",
+      "owner": "Operations"
+    },
+    {
+      "id": "20261127T001457181250Z-catering-fees",
+      "summary": "Additional catering fees are unverified.",
+      "evidence_ids": [
+        "20261127T001457181250Z-vendor-record"
+      ],
+      "status": "unverified",
+      "owner": "Operations"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "20261127T001457181250Z-defer",
+      "summary": "Defer final recommendation pending official floor-plan evidence.",
+      "evidence_ids": [
+        "20261127T001457181250Z-floor-plan-or-image",
+        "20261127T001457181250Z-vendor-record"
+      ],
+      "rationale": "Exercise records support comparison, while official spatial evidence is missing.",
+      "tradeoffs": [
+        "City Pantry provides more capacity at a higher listed cost.",
+        "Green Table leaves more budget headroom."
+      ]
+    }
+  ]
+}

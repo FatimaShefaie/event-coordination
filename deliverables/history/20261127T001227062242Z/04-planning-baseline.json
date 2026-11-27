@@ -1,0 +1,300 @@
+{
+  "schema_version": "event-coordination-stage-snapshot/2",
+  "snapshot_id": "20261127T001227062242Z-stage-04",
+  "run_id": "20261127T001227062242Z",
+  "stage": "planning-baseline",
+  "sequence": 4,
+  "created_at": "2026-11-27T00:12:29.461953Z",
+  "status": "partial",
+  "predecessor": {
+    "snapshot_id": "20261127T001227062242Z-stage-03",
+    "path": "03-constraint-model.json",
+    "sha256": "sha256:0c7c14c57ea0bc32bd80e2c2dfa0d7431a8841ec79750600831bfaf73541064d"
+  },
+  "state": {
+    "headcount_basis": [
+      {
+        "id": "20261127T001227062242Z-headcount",
+        "summary": "Source-derived planning and companion sensitivity counts.",
+        "evidence_ids": [
+          "20261127T001227062242Z-attendee-signals"
+        ],
+        "source_rows": [
+          "SIG-001",
+          "SIG-002",
+          "SIG-003",
+          "SIG-004",
+          "SIG-005",
+          "SIG-007"
+        ],
+        "planning_people": 245,
+        "companion_sensitivity": 249
+      }
+    ],
+    "schedule_dependencies": [
+      {
+        "id": "20261127T001227062242Z-CAL-001",
+        "summary": "preferred_event_window",
+        "evidence_ids": [
+          "20261127T001227062242Z-calendar"
+        ],
+        "source_row": {
+          "constraint_id": "CAL-001",
+          "owner": "Operations",
+          "constraint_type": "preferred_event_window",
+          "start_at": "2026-10-17T09:30:00+08:00",
+          "end_at": "2026-10-17T17:00:00+08:00",
+          "priority": "hard",
+          "notes": "Preferred event date",
+          "record_version": "calendar-2026-08-26"
+        }
+      },
+      {
+        "id": "20261127T001227062242Z-CAL-002",
+        "summary": "fallback_event_window",
+        "evidence_ids": [
+          "20261127T001227062242Z-calendar"
+        ],
+        "source_row": {
+          "constraint_id": "CAL-002",
+          "owner": "Operations",
+          "constraint_type": "fallback_event_window",
+          "start_at": "2026-10-24T09:30:00+08:00",
+          "end_at": "2026-10-24T17:00:00+08:00",
+          "priority": "soft",
+          "notes": "Fallback date",
+          "record_version": "calendar-2026-08-26"
+        }
+      },
+      {
+        "id": "20261127T001227062242Z-CAL-003",
+        "summary": "venue_hold",
+        "evidence_ids": [
+          "20261127T001227062242Z-calendar"
+        ],
+        "source_row": {
+          "constraint_id": "CAL-003",
+          "owner": "TICC",
+          "constraint_type": "venue_hold",
+          "start_at": "2026-10-17T07:30:00+08:00",
+          "end_at": "2026-10-17T18:30:00+08:00",
+          "priority": "hard",
+          "notes": "Hold expires 2026-09-05",
+          "record_version": "calendar-2026-08-26"
+        }
+      },
+      {
+        "id": "20261127T001227062242Z-CAL-004",
+        "summary": "keynote_availability",
+        "evidence_ids": [
+          "20261127T001227062242Z-calendar"
+        ],
+        "source_row": {
+          "constraint_id": "CAL-004",
+          "owner": "Programme",
+          "constraint_type": "keynote_availability",
+          "start_at": "2026-10-17T10:00:00+08:00",
+          "end_at": "2026-10-17T11:00:00+08:00",
+          "priority": "hard",
+          "notes": "Keynote unavailable on fallback date",
+          "record_version": "calendar-2026-08-26"
+        }
+      },
+      {
+        "id": "20261127T001227062242Z-CAL-005",
+        "summary": "decision_deadline",
+        "evidence_ids": [
+          "20261127T001227062242Z-calendar"
+        ],
+        "source_row": {
+          "constraint_id": "CAL-005",
+          "owner": "Operations",
+          "constraint_type": "decision_deadline",
+          "start_at": "2026-09-04T17:00:00+08:00",
+          "end_at": "2026-09-04T17:00:00+08:00",
+          "priority": "hard",
+          "notes": "Plan and budget decision",
+          "record_version": "calendar-2026-08-26"
+        }
+      },
+      {
+        "id": "20261127T001227062242Z-CAL-006",
+        "summary": "accessibility_walkthrough",
+        "evidence_ids": [
+          "20261127T001227062242Z-calendar"
+        ],
+        "source_row": {
+          "constraint_id": "CAL-006",
+          "owner": "Learner Experience",
+          "constraint_type": "accessibility_walkthrough",
+          "start_at": "2026-09-25T14:00:00+08:00",
+          "end_at": "2026-09-25T16:00:00+08:00",
+          "priority": "hard",
+          "notes": "Venue confirmation required first",
+          "record_version": "calendar-2026-08-26"
+        }
+      },
+      {
+        "id": "20261127T001227062242Z-CAL-007",
+        "summary": "rehearsal_window",
+        "evidence_ids": [
+          "20261127T001227062242Z-calendar"
+        ],
+        "source_row": {
+          "constraint_id": "CAL-007",
+          "owner": "Programme",
+          "constraint_type": "rehearsal_window",
+          "start_at": "2026-10-16T15:00:00+08:00",
+          "end_at": "2026-10-16T18:00:00+08:00",
+          "priority": "soft",
+          "notes": "Remote backup acceptable",
+          "record_version": "calendar-2026-08-26"
+        }
+      },
+      {
+        "id": "20261127T001227062242Z-CAL-008",
+        "summary": "teardown_deadline",
+        "evidence_ids": [
+          "20261127T001227062242Z-calendar"
+        ],
+        "source_row": {
+          "constraint_id": "CAL-008",
+          "owner": "TICC",
+          "constraint_type": "teardown_deadline",
+          "start_at": "2026-10-17T17:00:00+08:00",
+          "end_at": "2026-10-17T18:30:00+08:00",
+          "priority": "hard",
+          "notes": "All vendors clear by 18:30",
+          "record_version": "calendar-2026-08-26"
+        }
+      }
+    ],
+    "budget_baseline": [
+      {
+        "id": "20261127T001227062242Z-budget-basis",
+        "summary": "Category ceilings and communications and contingency allowances.",
+        "evidence_ids": [
+          "20261127T001227062242Z-budget",
+          "20261127T001227062242Z-event-brief"
+        ],
+        "categories": [
+          {
+            "category": "venue",
+            "planned_amount_twd": "155000",
+            "approval_limit_twd": "180000",
+            "committed_amount_twd": "0",
+            "owner": "Operations",
+            "record_version": "budget-2026-08-26"
+          },
+          {
+            "category": "catering",
+            "planned_amount_twd": "115000",
+            "approval_limit_twd": "135000",
+            "committed_amount_twd": "0",
+            "owner": "Operations",
+            "record_version": "budget-2026-08-26"
+          },
+          {
+            "category": "accessibility",
+            "planned_amount_twd": "65000",
+            "approval_limit_twd": "80000",
+            "committed_amount_twd": "0",
+            "owner": "Learner Experience",
+            "record_version": "budget-2026-08-26"
+          },
+          {
+            "category": "production",
+            "planned_amount_twd": "85000",
+            "approval_limit_twd": "100000",
+            "committed_amount_twd": "0",
+            "owner": "Programme",
+            "record_version": "budget-2026-08-26"
+          },
+          {
+            "category": "communications",
+            "planned_amount_twd": "25000",
+            "approval_limit_twd": "30000",
+            "committed_amount_twd": "0",
+            "owner": "Communications",
+            "record_version": "budget-2026-08-26"
+          },
+          {
+            "category": "security",
+            "planned_amount_twd": "25000",
+            "approval_limit_twd": "35000",
+            "committed_amount_twd": "0",
+            "owner": "Operations",
+            "record_version": "budget-2026-08-26"
+          },
+          {
+            "category": "contingency",
+            "planned_amount_twd": "40000",
+            "approval_limit_twd": "50000",
+            "committed_amount_twd": "0",
+            "owner": "Operations",
+            "record_version": "budget-2026-08-26"
+          }
+        ]
+      }
+    ],
+    "accessibility_baseline": [
+      {
+        "id": "20261127T001227062242Z-exercise-accessibility",
+        "summary": "Exercise access and service evidence; official spatial evidence is outstanding.",
+        "evidence_ids": [
+          "20261127T001227062242Z-venue-page",
+          "20261127T001227062242Z-attendee-signals",
+          "20261127T001227062242Z-floor-plan-or-image"
+        ]
+      }
+    ]
+  },
+  "consumed_record_ids": [
+    "20261127T001227062242Z-event-brief",
+    "20261127T001227062242Z-venue-page",
+    "20261127T001227062242Z-attendee-signals",
+    "20261127T001227062242Z-budget",
+    "20261127T001227062242Z-calendar",
+    "20261127T001227062242Z-vendor-record",
+    "20261127T001227062242Z-floor-plan-or-image",
+    "20261127T001227062242Z-venue-constraints",
+    "20261127T001227062242Z-service-constraints",
+    "20261127T001227062242Z-spatial-check",
+    "20261127T001227062242Z-preferred-date",
+    "20261127T001227062242Z-companion-assumption"
+  ],
+  "produced_record_ids": [
+    "20261127T001227062242Z-headcount",
+    "20261127T001227062242Z-CAL-001",
+    "20261127T001227062242Z-CAL-002",
+    "20261127T001227062242Z-CAL-003",
+    "20261127T001227062242Z-CAL-004",
+    "20261127T001227062242Z-CAL-005",
+    "20261127T001227062242Z-CAL-006",
+    "20261127T001227062242Z-CAL-007",
+    "20261127T001227062242Z-CAL-008",
+    "20261127T001227062242Z-budget-basis",
+    "20261127T001227062242Z-exercise-accessibility"
+  ],
+  "unresolved": [
+    {
+      "id": "20261127T001227062242Z-gap-floor-plan-or-image",
+      "summary": "Venue note refers to a public floor plan but no official media URL was disclosed.",
+      "evidence_ids": [
+        "20261127T001227062242Z-floor-plan-or-image"
+      ],
+      "status": "unverified",
+      "owner": "Operations"
+    },
+    {
+      "id": "20261127T001227062242Z-catering-fees",
+      "summary": "Additional catering fees are unverified.",
+      "evidence_ids": [
+        "20261127T001227062242Z-vendor-record"
+      ],
+      "status": "unverified",
+      "owner": "Operations"
+    }
+  ],
+  "decisions": []
+}

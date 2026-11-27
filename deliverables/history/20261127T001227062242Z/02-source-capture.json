@@ -1,0 +1,221 @@
+{
+  "schema_version": "event-coordination-stage-snapshot/2",
+  "snapshot_id": "20261127T001227062242Z-stage-02",
+  "run_id": "20261127T001227062242Z",
+  "stage": "source-capture",
+  "sequence": 2,
+  "created_at": "2026-11-27T00:12:29.460279Z",
+  "status": "partial",
+  "predecessor": {
+    "snapshot_id": "20261127T001227062242Z-stage-01",
+    "path": "01-scope-and-approval-gates.json",
+    "sha256": "sha256:d9fb62e77fd7b77feff60e3c394ed3e549d8d60165af677498f1c8d79a94d7c3"
+  },
+  "state": {
+    "sources": [
+      {
+        "id": "20261127T001227062242Z-event-brief",
+        "source_role": "event-brief",
+        "source_url": "https://private-pecorino-70e.notion.site/Project-3-Event-Coordination-Event-Brief-3ba0b700541e81d0af55dc1a8f49f5af",
+        "locator": "Heading: Event brief",
+        "summary": "Heading: Event brief",
+        "evidence_ids": [
+          "20261127T001227062242Z-event-brief"
+        ],
+        "attempted_at": "2026-11-27T00:12:27.062872Z",
+        "retrieved_at": "2026-11-27T00:12:09.959000Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/plain",
+        "version_metadata": {
+          "record_version": "EVENT-BRIEF-2026-08-26"
+        },
+        "content_hash": "sha256:9fa9a72f8466ae4db6d22038987a38f14c07e9aa6b70f6957047ab582a6c5e03",
+        "local_reference": "deliverables/snapshots/evidence/20261127T001227062242Z/event-brief.txt",
+        "hash_verified": true,
+        "observations": [],
+        "timestamp_basis": "retrieval"
+      },
+      {
+        "id": "20261127T001227062242Z-venue-page",
+        "source_role": "venue-page",
+        "source_url": "https://private-pecorino-70e.notion.site/Project-3-Event-Coordination-Event-Brief-3ba0b700541e81d0af55dc1a8f49f5af",
+        "locator": "Heading: Venue coordination record",
+        "summary": "Heading: Venue coordination record",
+        "evidence_ids": [
+          "20261127T001227062242Z-venue-page"
+        ],
+        "attempted_at": "2026-11-27T00:12:27.063156Z",
+        "retrieved_at": "2026-11-27T00:12:09.959000Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/plain",
+        "version_metadata": {
+          "record_version": "VEN-2026-08-26"
+        },
+        "content_hash": "sha256:3300aaab14d68f4c7dd2313b1c10969d9f529d7606b3aa43e5e4f125bf56e0c2",
+        "local_reference": "deliverables/snapshots/evidence/20261127T001227062242Z/venue-coordination-record.txt",
+        "hash_verified": true,
+        "observations": [],
+        "timestamp_basis": "retrieval"
+      },
+      {
+        "id": "20261127T001227062242Z-attendee-signals",
+        "source_role": "attendee-signals",
+        "source_url": "https://docs.google.com/spreadsheets/d/1IXAEAFsZM6Q9IZZ_9pGqbFQ7l2ikr-oThqrEKudHwIU/export?format=csv&gid=0",
+        "locator": "Tab: Attendee Signals (gid=0); CSV rows 1–14",
+        "summary": "Tab: Attendee Signals (gid=0)",
+        "evidence_ids": [
+          "20261127T001227062242Z-attendee-signals"
+        ],
+        "attempted_at": "2026-11-27T00:12:27.063384Z",
+        "retrieved_at": "2026-11-27T00:12:27.443225Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/csv",
+        "version_metadata": {
+          "observed_at": [
+            "2026-08-24 to 2026-08-26"
+          ]
+        },
+        "content_hash": "sha256:36bf8ee344dc115a7eacc3b80d1221c4f47e7fb60512cc25091f81fb4a5a1201",
+        "local_reference": "deliverables/snapshots/evidence/20261127T001227062242Z/attendee-signals.csv",
+        "hash_verified": true,
+        "observations": [],
+        "data_rows": 13,
+        "timestamp_basis": "retrieval"
+      },
+      {
+        "id": "20261127T001227062242Z-budget",
+        "source_role": "budget",
+        "source_url": "https://docs.google.com/spreadsheets/d/1Cxo7CvcgImz9HbT8PThZyvaTuyd44ug7w5rBA1z5qlM/export?format=csv&gid=0",
+        "locator": "Tab: Budget (gid=0); CSV rows 1–8",
+        "summary": "Tab: Budget (gid=0)",
+        "evidence_ids": [
+          "20261127T001227062242Z-budget"
+        ],
+        "attempted_at": "2026-11-27T00:12:27.446382Z",
+        "retrieved_at": "2026-11-27T00:12:28.154844Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/csv",
+        "version_metadata": {
+          "record_version": [
+            "budget-2026-08-26"
+          ]
+        },
+        "content_hash": "sha256:a7c02fca7e4d703c8e6cc6cb9b2e2b119e5d220a23de05fb07f4c75b888361f0",
+        "local_reference": "deliverables/snapshots/evidence/20261127T001227062242Z/budget.csv",
+        "hash_verified": true,
+        "observations": [],
+        "data_rows": 7,
+        "timestamp_basis": "retrieval"
+      },
+      {
+        "id": "20261127T001227062242Z-calendar",
+        "source_role": "calendar",
+        "source_url": "https://docs.google.com/spreadsheets/d/1f_i6tUCHbJV-Ug_j6U3T4LEZ3yAr2ucdBnID-4C_-8s/export?format=csv&gid=0",
+        "locator": "Tab: Calendar Constraints (gid=0); CSV rows 1–9",
+        "summary": "Tab: Calendar Constraints (gid=0)",
+        "evidence_ids": [
+          "20261127T001227062242Z-calendar"
+        ],
+        "attempted_at": "2026-11-27T00:12:28.155579Z",
+        "retrieved_at": "2026-11-27T00:12:28.620344Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/csv",
+        "version_metadata": {
+          "start_at": [
+            "2026-09-04T17:00:00+08:00",
+            "2026-09-25T14:00:00+08:00",
+            "2026-10-16T15:00:00+08:00",
+            "2026-10-17T07:30:00+08:00",
+            "2026-10-17T09:30:00+08:00",
+            "2026-10-17T10:00:00+08:00",
+            "2026-10-17T17:00:00+08:00",
+            "2026-10-24T09:30:00+08:00"
+          ],
+          "end_at": [
+            "2026-09-04T17:00:00+08:00",
+            "2026-09-25T16:00:00+08:00",
+            "2026-10-16T18:00:00+08:00",
+            "2026-10-17T11:00:00+08:00",
+            "2026-10-17T17:00:00+08:00",
+            "2026-10-17T18:30:00+08:00",
+            "2026-10-24T17:00:00+08:00"
+          ],
+          "record_version": [
+            "calendar-2026-08-26"
+          ]
+        },
+        "content_hash": "sha256:1fc9c1cb0a3da2710fac415de1b603d2def09e5d55986c2793d743cabdfa0842",
+        "local_reference": "deliverables/snapshots/evidence/20261127T001227062242Z/calendar.csv",
+        "hash_verified": true,
+        "observations": [],
+        "data_rows": 8,
+        "timestamp_basis": "retrieval"
+      },
+      {
+        "id": "20261127T001227062242Z-vendor-record",
+        "source_role": "vendor-record",
+        "source_url": "https://docs.google.com/spreadsheets/d/1cULbGrOQS-vuj862nV2EWND4oe0H5kf-smJ85VZegko/export?format=csv&gid=0",
+        "locator": "Tab: Vendor Quotes (gid=0); CSV rows 1–11",
+        "summary": "Tab: Vendor Quotes (gid=0)",
+        "evidence_ids": [
+          "20261127T001227062242Z-vendor-record"
+        ],
+        "attempted_at": "2026-11-27T00:12:28.622189Z",
+        "retrieved_at": "2026-11-27T00:12:29.324565Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/csv",
+        "version_metadata": {
+          "available_date": [
+            "2026-10-17 to 2026-10-24"
+          ],
+          "valid_until": [
+            "2026-09-05 to 2026-09-15"
+          ]
+        },
+        "content_hash": "sha256:9d0174ec53a01f6d167aa376beab87486d960a6b77aa3705372c1063ffb0b4b4",
+        "local_reference": "deliverables/snapshots/evidence/20261127T001227062242Z/vendor-record.csv",
+        "hash_verified": true,
+        "observations": [],
+        "data_rows": 10,
+        "timestamp_basis": "retrieval"
+      },
+      {
+        "id": "20261127T001227062242Z-floor-plan-or-image",
+        "source_role": "floor-plan-or-image",
+        "source_url": null,
+        "locator": "TICC 4F floor plan; exact locator unknown",
+        "summary": "TICC 4F floor plan; exact locator unknown",
+        "evidence_ids": [
+          "20261127T001227062242Z-floor-plan-or-image"
+        ],
+        "attempted_at": "2026-11-27T00:12:29.325413Z",
+        "retrieved_at": "2026-11-27T00:12:29.325413Z",
+        "retrieval_status": "unverified",
+        "content_type": "unknown",
+        "version_metadata": null,
+        "content_hash": null,
+        "local_reference": null,
+        "hash_verified": null,
+        "observations": [],
+        "referring_url": "https://private-pecorino-70e.notion.site/Project-3-Event-Coordination-Event-Brief-3ba0b700541e81d0af55dc1a8f49f5af",
+        "referring_locator": "Heading: Venue coordination record",
+        "error": "Venue note refers to a public floor plan but no official media URL was disclosed.",
+        "timestamp_basis": "attempt_or_gap_assessed"
+      }
+    ]
+  },
+  "consumed_record_ids": [
+    "20261127T001227062242Z-scope"
+  ],
+  "produced_record_ids": [
+    "20261127T001227062242Z-event-brief",
+    "20261127T001227062242Z-venue-page",
+    "20261127T001227062242Z-attendee-signals",
+    "20261127T001227062242Z-budget",
+    "20261127T001227062242Z-calendar",
+    "20261127T001227062242Z-vendor-record",
+    "20261127T001227062242Z-floor-plan-or-image"
+  ],
+  "unresolved": [],
+  "decisions": []
+}

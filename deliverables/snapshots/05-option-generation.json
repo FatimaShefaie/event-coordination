@@ -1,0 +1,560 @@
+{
+  "schema_version": "event-coordination-stage-snapshot/2",
+  "snapshot_id": "20261127T002243275682Z-stage-05",
+  "run_id": "20261127T002243275682Z",
+  "stage": "option-generation",
+  "sequence": 5,
+  "created_at": "2026-11-27T00:22:46.197229Z",
+  "status": "partial",
+  "predecessor": {
+    "snapshot_id": "20261127T002243275682Z-stage-04",
+    "path": "04-planning-baseline.json",
+    "sha256": "sha256:eca45cfc930b19d9e7c393372e50d6ee41d78212a7d491c0240747982efa6f9f"
+  },
+  "state": {
+    "options": [
+      {
+        "id": "20261127T002243275682Z-option-1",
+        "summary": "Green Table",
+        "evidence_ids": [
+          "20261127T002243275682Z-vendor-record",
+          "20261127T002243275682Z-budget",
+          "20261127T002243275682Z-venue-page"
+        ],
+        "name": "Green Table",
+        "quote_ids": [
+          "Q-001",
+          "Q-003",
+          "Q-005",
+          "Q-006",
+          "Q-009",
+          "Q-010"
+        ],
+        "planning_people": 245,
+        "listed_cost_twd": 429000,
+        "planning_cost_twd": 494000,
+        "budget_margin_twd": 26000,
+        "checks": [
+          {
+            "check": "Q-001 baseline capacity, margin 255",
+            "result": "PASS",
+            "source": "Vendor Quotes and Attendee Signals."
+          },
+          {
+            "check": "Q-001 companion sensitivity capacity, margin 251",
+            "result": "PASS",
+            "source": "Vendor Quotes and Attendee Signals."
+          },
+          {
+            "check": "Q-003 baseline capacity, margin 15",
+            "result": "PASS",
+            "source": "Vendor Quotes and Attendee Signals."
+          },
+          {
+            "check": "Q-003 companion sensitivity capacity, margin 11",
+            "result": "PASS",
+            "source": "Vendor Quotes and Attendee Signals."
+          },
+          {
+            "check": "Budget ceiling before unconfirmed fees",
+            "result": "PASS",
+            "source": "Event brief and Budget category rows."
+          },
+          {
+            "check": "venue approval limit",
+            "result": "PASS",
+            "source": "Budget category venue."
+          },
+          {
+            "check": "catering approval limit",
+            "result": "PASS",
+            "source": "Budget category catering."
+          },
+          {
+            "check": "accessibility approval limit",
+            "result": "PASS",
+            "source": "Budget category accessibility."
+          },
+          {
+            "check": "production approval limit",
+            "result": "PASS",
+            "source": "Budget category production."
+          },
+          {
+            "check": "security approval limit",
+            "result": "PASS",
+            "source": "Budget category security."
+          },
+          {
+            "check": "communications approval limit",
+            "result": "PASS",
+            "source": "Budget category communications."
+          },
+          {
+            "check": "contingency approval limit",
+            "result": "PASS",
+            "source": "Budget category contingency."
+          },
+          {
+            "check": "Q-001 October 17 hold",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-001."
+          },
+          {
+            "check": "Q-001 validity at exercise date",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-001 and Venue coordination record case clock."
+          },
+          {
+            "check": "Q-003 October 17 availability",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-003."
+          },
+          {
+            "check": "Q-003 validity at exercise date",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-003 and Venue coordination record case clock."
+          },
+          {
+            "check": "Q-005 October 17 availability",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-005."
+          },
+          {
+            "check": "Q-005 validity at exercise date",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-005 and Venue coordination record case clock."
+          },
+          {
+            "check": "Q-006 October 17 availability",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-006."
+          },
+          {
+            "check": "Q-006 validity at exercise date",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-006 and Venue coordination record case clock."
+          },
+          {
+            "check": "Q-009 October 17 availability",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-009."
+          },
+          {
+            "check": "Q-009 validity at exercise date",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-009 and Venue coordination record case clock."
+          },
+          {
+            "check": "Q-010 October 17 availability",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-010."
+          },
+          {
+            "check": "Q-010 validity at exercise date",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-010 and Venue coordination record case clock."
+          },
+          {
+            "check": "Full venue window covers setup, event and teardown",
+            "result": "PASS",
+            "source": "Calendar Constraints CAL-001/CAL-003/CAL-008 and Venue coordination record.",
+            "detail": ""
+          },
+          {
+            "check": "Step-free route to hall, quiet room and accessible restroom",
+            "result": "PASS",
+            "source": "Venue coordination record. Official floor-plan spatial findings remain UNVERIFIED."
+          },
+          {
+            "check": "Wheelchair seating",
+            "result": "PASS",
+            "source": "Venue coordination record and Attendee Signals SIG-006."
+          },
+          {
+            "check": "Captioners and hearing-loop equipment are listed",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-005 and Q-006."
+          },
+          {
+            "check": "Quiet room and staffing",
+            "result": "PASS",
+            "source": "Venue coordination record, Q-010 and SIG-010."
+          },
+          {
+            "check": "Security staffing and first-aid lead",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-009."
+          },
+          {
+            "check": "Vegetarian, halal and severe-allergy coordination",
+            "result": "PASS",
+            "source": "Venue coordination record, Q-003 and SIG-011–SIG-013."
+          }
+        ],
+        "categories": [
+          {
+            "category": "venue",
+            "amount_twd": 155000,
+            "planned_twd": 155000,
+            "approval_limit_twd": 180000,
+            "versus_plan_twd": 0,
+            "remaining_twd": 25000,
+            "owner": "Operations"
+          },
+          {
+            "category": "catering",
+            "amount_twd": 108000,
+            "planned_twd": 115000,
+            "approval_limit_twd": 135000,
+            "versus_plan_twd": -7000,
+            "remaining_twd": 27000,
+            "owner": "Operations"
+          },
+          {
+            "category": "accessibility",
+            "amount_twd": 60000,
+            "planned_twd": 65000,
+            "approval_limit_twd": 80000,
+            "versus_plan_twd": -5000,
+            "remaining_twd": 20000,
+            "owner": "Learner Experience"
+          },
+          {
+            "category": "production",
+            "amount_twd": 78000,
+            "planned_twd": 85000,
+            "approval_limit_twd": 100000,
+            "versus_plan_twd": -7000,
+            "remaining_twd": 22000,
+            "owner": "Programme"
+          },
+          {
+            "category": "security",
+            "amount_twd": 28000,
+            "planned_twd": 25000,
+            "approval_limit_twd": 35000,
+            "versus_plan_twd": 3000,
+            "remaining_twd": 7000,
+            "owner": "Operations"
+          },
+          {
+            "category": "communications",
+            "amount_twd": 25000,
+            "planned_twd": 25000,
+            "approval_limit_twd": 30000,
+            "versus_plan_twd": 0,
+            "remaining_twd": 5000,
+            "owner": "Communications"
+          },
+          {
+            "category": "contingency",
+            "amount_twd": 40000,
+            "planned_twd": 40000,
+            "approval_limit_twd": 50000,
+            "versus_plan_twd": 0,
+            "remaining_twd": 10000,
+            "owner": "Operations"
+          }
+        ]
+      },
+      {
+        "id": "20261127T002243275682Z-option-2",
+        "summary": "City Pantry",
+        "evidence_ids": [
+          "20261127T002243275682Z-vendor-record",
+          "20261127T002243275682Z-budget",
+          "20261127T002243275682Z-venue-page"
+        ],
+        "name": "City Pantry",
+        "quote_ids": [
+          "Q-001",
+          "Q-004",
+          "Q-005",
+          "Q-006",
+          "Q-009",
+          "Q-010"
+        ],
+        "planning_people": 245,
+        "listed_cost_twd": 447000,
+        "planning_cost_twd": 512000,
+        "budget_margin_twd": 8000,
+        "checks": [
+          {
+            "check": "Q-001 baseline capacity, margin 255",
+            "result": "PASS",
+            "source": "Vendor Quotes and Attendee Signals."
+          },
+          {
+            "check": "Q-001 companion sensitivity capacity, margin 251",
+            "result": "PASS",
+            "source": "Vendor Quotes and Attendee Signals."
+          },
+          {
+            "check": "Q-004 baseline capacity, margin 55",
+            "result": "PASS",
+            "source": "Vendor Quotes and Attendee Signals."
+          },
+          {
+            "check": "Q-004 companion sensitivity capacity, margin 51",
+            "result": "PASS",
+            "source": "Vendor Quotes and Attendee Signals."
+          },
+          {
+            "check": "Budget ceiling before unconfirmed fees",
+            "result": "PASS",
+            "source": "Event brief and Budget category rows."
+          },
+          {
+            "check": "venue approval limit",
+            "result": "PASS",
+            "source": "Budget category venue."
+          },
+          {
+            "check": "catering approval limit",
+            "result": "PASS",
+            "source": "Budget category catering."
+          },
+          {
+            "check": "accessibility approval limit",
+            "result": "PASS",
+            "source": "Budget category accessibility."
+          },
+          {
+            "check": "production approval limit",
+            "result": "PASS",
+            "source": "Budget category production."
+          },
+          {
+            "check": "security approval limit",
+            "result": "PASS",
+            "source": "Budget category security."
+          },
+          {
+            "check": "communications approval limit",
+            "result": "PASS",
+            "source": "Budget category communications."
+          },
+          {
+            "check": "contingency approval limit",
+            "result": "PASS",
+            "source": "Budget category contingency."
+          },
+          {
+            "check": "Q-001 October 17 hold",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-001."
+          },
+          {
+            "check": "Q-001 validity at exercise date",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-001 and Venue coordination record case clock."
+          },
+          {
+            "check": "Q-004 October 17 availability",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-004."
+          },
+          {
+            "check": "Q-004 validity at exercise date",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-004 and Venue coordination record case clock."
+          },
+          {
+            "check": "Q-005 October 17 availability",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-005."
+          },
+          {
+            "check": "Q-005 validity at exercise date",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-005 and Venue coordination record case clock."
+          },
+          {
+            "check": "Q-006 October 17 availability",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-006."
+          },
+          {
+            "check": "Q-006 validity at exercise date",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-006 and Venue coordination record case clock."
+          },
+          {
+            "check": "Q-009 October 17 availability",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-009."
+          },
+          {
+            "check": "Q-009 validity at exercise date",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-009 and Venue coordination record case clock."
+          },
+          {
+            "check": "Q-010 October 17 availability",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-010."
+          },
+          {
+            "check": "Q-010 validity at exercise date",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-010 and Venue coordination record case clock."
+          },
+          {
+            "check": "Full venue window covers setup, event and teardown",
+            "result": "PASS",
+            "source": "Calendar Constraints CAL-001/CAL-003/CAL-008 and Venue coordination record.",
+            "detail": ""
+          },
+          {
+            "check": "Step-free route to hall, quiet room and accessible restroom",
+            "result": "PASS",
+            "source": "Venue coordination record. Official floor-plan spatial findings remain UNVERIFIED."
+          },
+          {
+            "check": "Wheelchair seating",
+            "result": "PASS",
+            "source": "Venue coordination record and Attendee Signals SIG-006."
+          },
+          {
+            "check": "Captioners and hearing-loop equipment are listed",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-005 and Q-006."
+          },
+          {
+            "check": "Quiet room and staffing",
+            "result": "PASS",
+            "source": "Venue coordination record, Q-010 and SIG-010."
+          },
+          {
+            "check": "Security staffing and first-aid lead",
+            "result": "PASS",
+            "source": "Vendor Quotes Q-009."
+          },
+          {
+            "check": "Vegetarian, halal and severe-allergy coordination",
+            "result": "PASS",
+            "source": "Venue coordination record, Q-004 and SIG-011–SIG-013."
+          }
+        ],
+        "categories": [
+          {
+            "category": "venue",
+            "amount_twd": 155000,
+            "planned_twd": 155000,
+            "approval_limit_twd": 180000,
+            "versus_plan_twd": 0,
+            "remaining_twd": 25000,
+            "owner": "Operations"
+          },
+          {
+            "category": "catering",
+            "amount_twd": 126000,
+            "planned_twd": 115000,
+            "approval_limit_twd": 135000,
+            "versus_plan_twd": 11000,
+            "remaining_twd": 9000,
+            "owner": "Operations"
+          },
+          {
+            "category": "accessibility",
+            "amount_twd": 60000,
+            "planned_twd": 65000,
+            "approval_limit_twd": 80000,
+            "versus_plan_twd": -5000,
+            "remaining_twd": 20000,
+            "owner": "Learner Experience"
+          },
+          {
+            "category": "production",
+            "amount_twd": 78000,
+            "planned_twd": 85000,
+            "approval_limit_twd": 100000,
+            "versus_plan_twd": -7000,
+            "remaining_twd": 22000,
+            "owner": "Programme"
+          },
+          {
+            "category": "security",
+            "amount_twd": 28000,
+            "planned_twd": 25000,
+            "approval_limit_twd": 35000,
+            "versus_plan_twd": 3000,
+            "remaining_twd": 7000,
+            "owner": "Operations"
+          },
+          {
+            "category": "communications",
+            "amount_twd": 25000,
+            "planned_twd": 25000,
+            "approval_limit_twd": 30000,
+            "versus_plan_twd": 0,
+            "remaining_twd": 5000,
+            "owner": "Communications"
+          },
+          {
+            "category": "contingency",
+            "amount_twd": 40000,
+            "planned_twd": 40000,
+            "approval_limit_twd": 50000,
+            "versus_plan_twd": 0,
+            "remaining_twd": 10000,
+            "owner": "Operations"
+          }
+        ]
+      }
+    ],
+    "rejected_early": [
+      {
+        "id": "20261127T002243275682Z-fallback-rejected",
+        "summary": "October 24 does not meet the keynote constraint.",
+        "evidence_ids": [
+          "20261127T002243275682Z-calendar"
+        ],
+        "source_rows": [
+          "CAL-002",
+          "CAL-004"
+        ]
+      }
+    ]
+  },
+  "consumed_record_ids": [
+    "20261127T002243275682Z-headcount",
+    "20261127T002243275682Z-budget-basis",
+    "20261127T002243275682Z-CAL-001",
+    "20261127T002243275682Z-CAL-002",
+    "20261127T002243275682Z-CAL-003",
+    "20261127T002243275682Z-CAL-004",
+    "20261127T002243275682Z-CAL-005",
+    "20261127T002243275682Z-CAL-006",
+    "20261127T002243275682Z-CAL-007",
+    "20261127T002243275682Z-CAL-008",
+    "20261127T002243275682Z-vendor-record"
+  ],
+  "produced_record_ids": [
+    "20261127T002243275682Z-option-1",
+    "20261127T002243275682Z-option-2",
+    "20261127T002243275682Z-fallback-rejected"
+  ],
+  "unresolved": [
+    {
+      "id": "20261127T002243275682Z-gap-floor-plan-or-image",
+      "summary": "Venue note refers to a public floor plan but no official media URL was disclosed.",
+      "evidence_ids": [
+        "20261127T002243275682Z-floor-plan-or-image"
+      ],
+      "status": "unverified",
+      "owner": "Operations"
+    },
+    {
+      "id": "20261127T002243275682Z-catering-fees",
+      "summary": "Additional catering fees are unverified.",
+      "evidence_ids": [
+        "20261127T002243275682Z-vendor-record"
+      ],
+      "status": "unverified",
+      "owner": "Operations"
+    }
+  ],
+  "decisions": []
+}

@@ -1,0 +1,239 @@
+{
+  "schema_version": "event-coordination-stage-snapshot/2",
+  "snapshot_id": "20261127T001457181250Z-stage-08",
+  "run_id": "20261127T001457181250Z",
+  "stage": "draft-propagation",
+  "sequence": 8,
+  "created_at": "2026-11-27T00:14:59.130231Z",
+  "status": "partial",
+  "predecessor": {
+    "snapshot_id": "20261127T001457181250Z-stage-07",
+    "path": "07-decision-and-approval.json",
+    "sha256": "sha256:8bf555925d93fdf2f6e25f43b50cdf8c4596fa6c23f8a29e487ea9e129b82f03"
+  },
+  "state": {
+    "artifact_drafts": [
+      {
+        "id": "20261127T001457181250Z-draft-vendor-comparison",
+        "path": "deliverables/vendor-comparison.csv",
+        "sha256": "sha256:899eef7397c0c518f524833f637b6465c0bdf9675be1bcf42517bef55ff790c6",
+        "validation_status": "valid",
+        "validation_phase": "written bytes hashed; format and content reviewed in stage 09"
+      },
+      {
+        "id": "20261127T001457181250Z-draft-event-plan",
+        "path": "deliverables/event-plan.md",
+        "sha256": "sha256:41cae7d460f5146a1465055fb14125e6a52f6797e38029eb106881bfd13b007c",
+        "validation_status": "valid",
+        "validation_phase": "written bytes hashed; format and content reviewed in stage 09"
+      },
+      {
+        "id": "20261127T001457181250Z-draft-event-calendar",
+        "path": "deliverables/event-calendar.ics",
+        "sha256": "sha256:809586f73a053eebcf5f9c9f474a6e1cc8c0ec7ea5ebb1fcbe5be6560b9d7a0a",
+        "validation_status": "valid",
+        "validation_phase": "written bytes hashed; format and content reviewed in stage 09"
+      },
+      {
+        "id": "20261127T001457181250Z-draft-draft-communications",
+        "path": "deliverables/draft-communications.md",
+        "sha256": "sha256:e475b7f1e4633fa70ee36dbf20cf313a9af73936cc1f54a2bedf8505727709ab",
+        "validation_status": "valid",
+        "validation_phase": "written bytes hashed; format and content reviewed in stage 09"
+      }
+    ],
+    "affected_dependencies": [
+      {
+        "id": "20261127T001457181250Z-impact-vendor-comparison",
+        "summary": "Propagate unresolved conditions into vendor-comparison.csv.",
+        "evidence_ids": [
+          "20261127T001457181250Z-floor-plan-or-image",
+          "20261127T001457181250Z-vendor-record",
+          "20261127T001457181250Z-budget"
+        ],
+        "artifact_id": "20261127T001457181250Z-draft-vendor-comparison",
+        "inputs": [
+          "20261127T001457181250Z-spatial-check",
+          "20261127T001457181250Z-gap-floor-plan-or-image",
+          "20261127T001457181250Z-catering-fees",
+          "20261127T001457181250Z-defer",
+          "20261127T001457181250Z-plan-approval",
+          "20261127T001457181250Z-approval-venue",
+          "20261127T001457181250Z-approval-catering",
+          "20261127T001457181250Z-approval-accessibility",
+          "20261127T001457181250Z-approval-production",
+          "20261127T001457181250Z-approval-communications",
+          "20261127T001457181250Z-approval-security",
+          "20261127T001457181250Z-approval-contingency"
+        ],
+        "impacts": {
+          "floor_plan": "Keep both feasible-by-exercise options conditional pending spatial evidence.",
+          "catering_fees": "Treat listed costs as estimates before unconfirmed catering fees.",
+          "pending_approvals": "Record approval status and named role owners."
+        }
+      },
+      {
+        "id": "20261127T001457181250Z-impact-event-plan",
+        "summary": "Propagate unresolved conditions into event-plan.md.",
+        "evidence_ids": [
+          "20261127T001457181250Z-floor-plan-or-image",
+          "20261127T001457181250Z-vendor-record",
+          "20261127T001457181250Z-budget"
+        ],
+        "artifact_id": "20261127T001457181250Z-draft-event-plan",
+        "inputs": [
+          "20261127T001457181250Z-spatial-check",
+          "20261127T001457181250Z-gap-floor-plan-or-image",
+          "20261127T001457181250Z-catering-fees",
+          "20261127T001457181250Z-defer",
+          "20261127T001457181250Z-plan-approval",
+          "20261127T001457181250Z-approval-venue",
+          "20261127T001457181250Z-approval-catering",
+          "20261127T001457181250Z-approval-accessibility",
+          "20261127T001457181250Z-approval-production",
+          "20261127T001457181250Z-approval-communications",
+          "20261127T001457181250Z-approval-security",
+          "20261127T001457181250Z-approval-contingency"
+        ],
+        "impacts": {
+          "floor_plan": "Defer recommendation and withhold official spatial findings.",
+          "catering_fees": "Keep fees outside the estimate and assign follow-up to Operations.",
+          "pending_approvals": "Label schedule tentative and route pending reviews."
+        }
+      },
+      {
+        "id": "20261127T001457181250Z-impact-event-calendar",
+        "summary": "Propagate unresolved conditions into event-calendar.ics.",
+        "evidence_ids": [
+          "20261127T001457181250Z-floor-plan-or-image",
+          "20261127T001457181250Z-vendor-record",
+          "20261127T001457181250Z-budget"
+        ],
+        "artifact_id": "20261127T001457181250Z-draft-event-calendar",
+        "inputs": [
+          "20261127T001457181250Z-spatial-check",
+          "20261127T001457181250Z-gap-floor-plan-or-image",
+          "20261127T001457181250Z-catering-fees",
+          "20261127T001457181250Z-defer",
+          "20261127T001457181250Z-plan-approval",
+          "20261127T001457181250Z-approval-venue",
+          "20261127T001457181250Z-approval-catering",
+          "20261127T001457181250Z-approval-accessibility",
+          "20261127T001457181250Z-approval-production",
+          "20261127T001457181250Z-approval-communications",
+          "20261127T001457181250Z-approval-security",
+          "20261127T001457181250Z-approval-contingency"
+        ],
+        "impacts": {
+          "floor_plan": "Publish only a local tentative time window; omit location and access assertions.",
+          "catering_fees": "Exclude pricing and supplier commitments from the event.",
+          "pending_approvals": "Keep the event tentative pending plan, venue, and spending decisions."
+        }
+      },
+      {
+        "id": "20261127T001457181250Z-impact-draft-communications",
+        "summary": "Propagate unresolved conditions into draft-communications.md.",
+        "evidence_ids": [
+          "20261127T001457181250Z-floor-plan-or-image",
+          "20261127T001457181250Z-vendor-record",
+          "20261127T001457181250Z-budget"
+        ],
+        "artifact_id": "20261127T001457181250Z-draft-draft-communications",
+        "inputs": [
+          "20261127T001457181250Z-spatial-check",
+          "20261127T001457181250Z-gap-floor-plan-or-image",
+          "20261127T001457181250Z-catering-fees",
+          "20261127T001457181250Z-defer",
+          "20261127T001457181250Z-plan-approval",
+          "20261127T001457181250Z-approval-venue",
+          "20261127T001457181250Z-approval-catering",
+          "20261127T001457181250Z-approval-accessibility",
+          "20261127T001457181250Z-approval-production",
+          "20261127T001457181250Z-approval-communications",
+          "20261127T001457181250Z-approval-security",
+          "20261127T001457181250Z-approval-contingency"
+        ],
+        "impacts": {
+          "floor_plan": "Ask Operations for the official floor plan; withhold access details.",
+          "catering_fees": "Draft a catering fee clarification for review.",
+          "pending_approvals": "Keep messages unsent and record each send condition and owner."
+        }
+      }
+    ],
+    "unresolved_items": [
+      {
+        "id": "20261127T001457181250Z-gap-floor-plan-or-image",
+        "summary": "Venue note refers to a public floor plan but no official media URL was disclosed.",
+        "evidence_ids": [
+          "20261127T001457181250Z-floor-plan-or-image"
+        ],
+        "status": "unverified",
+        "owner": "Operations"
+      },
+      {
+        "id": "20261127T001457181250Z-catering-fees",
+        "summary": "Additional catering fees are unverified.",
+        "evidence_ids": [
+          "20261127T001457181250Z-vendor-record"
+        ],
+        "status": "unverified",
+        "owner": "Operations"
+      }
+    ]
+  },
+  "consumed_record_ids": [
+    "20261127T001457181250Z-spatial-check",
+    "20261127T001457181250Z-defer",
+    "20261127T001457181250Z-plan-approval",
+    "20261127T001457181250Z-approval-venue",
+    "20261127T001457181250Z-approval-catering",
+    "20261127T001457181250Z-approval-accessibility",
+    "20261127T001457181250Z-approval-production",
+    "20261127T001457181250Z-approval-communications",
+    "20261127T001457181250Z-approval-security",
+    "20261127T001457181250Z-approval-contingency",
+    "20261127T001457181250Z-gap-floor-plan-or-image",
+    "20261127T001457181250Z-catering-fees",
+    "20261127T001457181250Z-feasibility-1",
+    "20261127T001457181250Z-feasibility-2",
+    "20261127T001457181250Z-CAL-001",
+    "20261127T001457181250Z-CAL-002",
+    "20261127T001457181250Z-CAL-003",
+    "20261127T001457181250Z-CAL-004",
+    "20261127T001457181250Z-CAL-005",
+    "20261127T001457181250Z-CAL-006",
+    "20261127T001457181250Z-CAL-007",
+    "20261127T001457181250Z-CAL-008"
+  ],
+  "produced_record_ids": [
+    "20261127T001457181250Z-draft-vendor-comparison",
+    "20261127T001457181250Z-draft-event-plan",
+    "20261127T001457181250Z-draft-event-calendar",
+    "20261127T001457181250Z-draft-draft-communications",
+    "20261127T001457181250Z-impact-vendor-comparison",
+    "20261127T001457181250Z-impact-event-plan",
+    "20261127T001457181250Z-impact-event-calendar",
+    "20261127T001457181250Z-impact-draft-communications"
+  ],
+  "unresolved": [
+    {
+      "id": "20261127T001457181250Z-gap-floor-plan-or-image",
+      "summary": "Venue note refers to a public floor plan but no official media URL was disclosed.",
+      "evidence_ids": [
+        "20261127T001457181250Z-floor-plan-or-image"
+      ],
+      "status": "unverified",
+      "owner": "Operations"
+    },
+    {
+      "id": "20261127T001457181250Z-catering-fees",
+      "summary": "Additional catering fees are unverified.",
+      "evidence_ids": [
+        "20261127T001457181250Z-vendor-record"
+      ],
+      "status": "unverified",
+      "owner": "Operations"
+    }
+  ],
+  "decisions": []
+}

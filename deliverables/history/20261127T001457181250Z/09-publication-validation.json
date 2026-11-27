@@ -1,0 +1,116 @@
+{
+  "schema_version": "event-coordination-stage-snapshot/2",
+  "snapshot_id": "20261127T001457181250Z-stage-09",
+  "run_id": "20261127T001457181250Z",
+  "stage": "publication-validation",
+  "sequence": 9,
+  "created_at": "2026-11-27T00:14:59.131480Z",
+  "status": "partial",
+  "predecessor": {
+    "snapshot_id": "20261127T001457181250Z-stage-08",
+    "path": "08-draft-propagation.json",
+    "sha256": "sha256:6312461bb7e45fa250ed9e8a0eeda23873a1a8c8b640efee9f85d2c9e0c046dd"
+  },
+  "state": {
+    "artifacts": [
+      {
+        "id": "20261127T001457181250Z-draft-vendor-comparison",
+        "path": "deliverables/vendor-comparison.csv",
+        "sha256": "sha256:899eef7397c0c518f524833f637b6465c0bdf9675be1bcf42517bef55ff790c6",
+        "validation_status": "valid"
+      },
+      {
+        "id": "20261127T001457181250Z-draft-event-plan",
+        "path": "deliverables/event-plan.md",
+        "sha256": "sha256:41cae7d460f5146a1465055fb14125e6a52f6797e38029eb106881bfd13b007c",
+        "validation_status": "valid"
+      },
+      {
+        "id": "20261127T001457181250Z-draft-event-calendar",
+        "path": "deliverables/event-calendar.ics",
+        "sha256": "sha256:809586f73a053eebcf5f9c9f474a6e1cc8c0ec7ea5ebb1fcbe5be6560b9d7a0a",
+        "validation_status": "valid"
+      },
+      {
+        "id": "20261127T001457181250Z-draft-draft-communications",
+        "path": "deliverables/draft-communications.md",
+        "sha256": "sha256:e475b7f1e4633fa70ee36dbf20cf313a9af73936cc1f54a2bedf8505727709ab",
+        "validation_status": "valid"
+      }
+    ],
+    "validation_checks": [
+      {
+        "id": "20261127T001457181250Z-validation-vendor-comparison",
+        "summary": "CSV headers, both option records, and source-derived costs and IDs",
+        "evidence_ids": [],
+        "artifact_id": "20261127T001457181250Z-draft-vendor-comparison",
+        "status": "pass",
+        "hash_verified": true
+      },
+      {
+        "id": "20261127T001457181250Z-validation-event-plan",
+        "summary": "Tentative programme, non-overlap, calendar dependencies, and deferral",
+        "evidence_ids": [],
+        "artifact_id": "20261127T001457181250Z-draft-event-plan",
+        "status": "pass",
+        "hash_verified": true
+      },
+      {
+        "id": "20261127T001457181250Z-validation-event-calendar",
+        "summary": "VCALENDAR structure, draft method, and tentative Taipei event or documented empty calendar",
+        "evidence_ids": [],
+        "artifact_id": "20261127T001457181250Z-draft-event-calendar",
+        "status": "pass",
+        "hash_verified": true
+      },
+      {
+        "id": "20261127T001457181250Z-validation-draft-communications",
+        "summary": "Every message labeled UNSENT DRAFT with audience, purpose, condition, and owner",
+        "evidence_ids": [],
+        "artifact_id": "20261127T001457181250Z-draft-draft-communications",
+        "status": "pass",
+        "hash_verified": true
+      }
+    ],
+    "publication_status": "blocked"
+  },
+  "consumed_record_ids": [
+    "20261127T001457181250Z-draft-vendor-comparison",
+    "20261127T001457181250Z-draft-event-plan",
+    "20261127T001457181250Z-draft-event-calendar",
+    "20261127T001457181250Z-draft-draft-communications",
+    "20261127T001457181250Z-impact-vendor-comparison",
+    "20261127T001457181250Z-impact-event-plan",
+    "20261127T001457181250Z-impact-event-calendar",
+    "20261127T001457181250Z-impact-draft-communications",
+    "20261127T001457181250Z-gap-floor-plan-or-image",
+    "20261127T001457181250Z-catering-fees"
+  ],
+  "produced_record_ids": [
+    "20261127T001457181250Z-validation-vendor-comparison",
+    "20261127T001457181250Z-validation-event-plan",
+    "20261127T001457181250Z-validation-event-calendar",
+    "20261127T001457181250Z-validation-draft-communications"
+  ],
+  "unresolved": [
+    {
+      "id": "20261127T001457181250Z-gap-floor-plan-or-image",
+      "summary": "Venue note refers to a public floor plan but no official media URL was disclosed.",
+      "evidence_ids": [
+        "20261127T001457181250Z-floor-plan-or-image"
+      ],
+      "status": "unverified",
+      "owner": "Operations"
+    },
+    {
+      "id": "20261127T001457181250Z-catering-fees",
+      "summary": "Additional catering fees are unverified.",
+      "evidence_ids": [
+        "20261127T001457181250Z-vendor-record"
+      ],
+      "status": "unverified",
+      "owner": "Operations"
+    }
+  ],
+  "decisions": []
+}
